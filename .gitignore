@@ -1,0 +1,30 @@
+# Vídeos (arquivos pesados — armazene em storage externo)
+videos/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Imagens de thumbnail grandes
+videos/thumb/
+
+# Dados sensíveis / gerados em runtime
+pcc/cadastro/usuarios.json
+postar_video/informacoes_videos.json
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Logs e temporários PHP
+*.log
+*.tmp
+/tmp/

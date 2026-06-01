@@ -1,0 +1,158 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fundo roxo escuro */
+body {
+    background: #0a050f;
+    font-family: Arial, sans-serif;
+    padding-top: 70px;
+}
+
+.pesquisa-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+#titulo {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 30px;
+    border-left: 4px solid #9b4dff;
+    padding-left: 15px;
+}
+
+.resultados-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.card-filme {
+    position: relative;
+    background: linear-gradient(145deg, #120c1c, #0a0612);
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: pointer;
+    border: 1px solid #2a1a4a;
+    transition: all 0.3s;
+}
+
+.card-filme:hover {
+    border-color: #9b4dff;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(155, 77, 255, 0.3);
+}
+
+.card-imagem {
+    width: 100%;
+}
+
+.card-imagem img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+}
+
+.card-info {
+    padding: 12px;
+}
+
+.card-titulo {
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* LINHA ÚNICA: ANO | CLASSIFICAÇÃO - DURAÇÃO | NOTA */
+.card-linha {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 12px;
+}
+
+.card-linha-esquerda {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.ano {
+    color: #b9a9ff;
+}
+
+.classificacao {
+    background: #2a1a45;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 10px;
+    color: #dbbaff;
+}
+
+.duracao {
+    color: #aaa;
+}
+
+.nota-texto {
+    color: #ffcd4d;
+    font-size: 12px;
+}
+
+.nota-texto .votos {
+    color: #aaa;
+    font-size: 10px;
+}
+
+/* BOTÃO RETÂNGULO AMARELO NO CANTO SUPERIOR DIREITO */
+.btn-adicionar-lista {
+    position: absolute;
+    right: 10px;
+    background: #ffcd4d;
+    border: none;
+    top: 1px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    z-index: 10;
+}
+
+.btn-adicionar-lista:hover {
+    background: #ffaa00;
+    transform: scale(1.05);
+}
+
+.btn-adicionar-lista span {
+    color: #000;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nao-encontrado {
+    color: #aaa;
+    text-align: center;
+    padding: 50px;
+    font-size: 16px;
+}
+
+/* Responsivo */
+@media (max-width: 500px) {
+    .card-linha {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

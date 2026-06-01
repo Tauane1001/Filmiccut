@@ -1,0 +1,325 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #000;
+    color: #fff;
+    padding-top: 70px;
+}
+/* ÁREA DE CIMA */
+#ConteudoCima {
+    position: relative;
+    height: 500px; /* altura controlada */
+    overflow: hidden;
+}
+
+#imagemFundo {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+}
+
+#imagemFundo::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, #000 10%, rgba(0,0,0,0.3));
+}
+
+/* TÍTULO */
+#tituloFilme {
+    position: absolute;
+    top: 70%;
+    left: 50px;
+    font-size: 55px;
+    font-weight: bold;
+    z-index: 1;
+}
+
+/* BOTÃO */
+#botaoFilme {
+    position: absolute;
+    top: 85%;
+    left: 50px;
+    padding: 12px 25px;
+    background-color: #fff;
+    color: #000;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.3s;
+    z-index: 1;
+}
+
+#botaoFilme:hover {
+    background-color: #8a2be2;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+
+
+
+
+
+/* SELEÇÃO COMENTÁRIOS / DESCIÇÃO */
+
+
+
+#selecao {
+    display: flex;
+    gap: 30px;
+    padding: 15px 50px;
+    border-bottom: 2px solid #8a2be2;
+}
+
+.itensSelecao {
+    cursor: pointer;
+    color: #aaa;
+    transition: 0.3s;
+}
+
+.itensSelecao:hover {
+    color: #8a2be2;
+}
+
+/*TROCA DE DESCRIÇÃO PARA COMENTÁRIOS E VICE-VERSA*/
+
+.conteudoOculto {
+    display: none;
+}
+
+.conteudoAtivo {
+    display: block;
+}
+
+#descricaoBox.conteudoAtivo {
+    display: flex;
+}
+
+#trailerBox.conteudoAtivo{
+    display: flex;
+}
+
+/* sobrescreve só para comentários */
+#comentariosBox.conteudoAtivo {
+    display: block;
+}
+
+.ativo {
+    color: #8a2be2;
+    border-bottom: 2px solid #8a2be2;
+}
+
+
+
+
+
+
+/* CONTEÚDO GERAL */
+#conteudoBaixo {
+    padding: 30px 50px;
+}
+
+/* DESCRIÇÃO (2 COLUNAS) */
+#descricaoBox {
+    gap: 40px;
+    position: relative;
+}
+
+/* CADA BLOCO */
+.enbaixo {
+    flex: 1;
+    background-color: #111;
+    padding: 20px;
+    border-radius: 8px;
+    z-index: 1;
+}
+
+.enbaixo:hover {
+    border: 1px solid #8a2be2;
+}
+
+/* LINHA DIVISÓRIA NO MEIO */
+#descricaoBox::after {
+    content: "";
+    position: absolute;
+    top: 10px;
+    bottom: 10px;
+    left: 50%;
+    width: 1px;
+    background-color: #8a2be2;
+    transform: translateX(-50%);
+}
+
+
+
+
+
+
+
+
+/*PARTE SOBRE*/
+
+
+/* LINHAS */
+.infoLinha {
+    display: flex;
+    flex-direction: column;
+    padding: 12px 0;
+    border-bottom: 1px solid #8a2be2; /* linha roxa */
+}
+
+/* TÍTULO (Direção, Roteirista...) */
+.tituloInfo {
+    font-size: 14px;
+    color: #aaa;
+    margin-bottom: 5px;
+}
+
+/* VALOR (nomes) */
+.valorInfo {
+    font-size: 16px;
+    color: #fff;
+}
+
+/* EFEITO HOVER NOS NOMES */
+.valorInfo:hover {
+    color: #8a2be2;
+    cursor: pointer;
+}
+
+
+
+
+/*PARTE COMENTÁRIOS*/
+
+
+/* ÁREA DE COMENTÁRIO */
+#areaComentario {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* TEXTAREA */
+#inputComentario {
+    width: 100%;
+    height: 80px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background-color: #111;
+    color: #fff;
+    resize: none;
+    font-size: 20px;
+}
+
+/* BOTÃO */
+#areaComentario button {
+    width: 120px;
+    padding: 8px;
+    background-color: #fff;
+    color: #000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#areaComentario button:hover {
+    background-color: #8a2be2;
+    color: #fff;
+
+}
+
+/* LISTA DE COMENTÁRIOS */
+#listaComentarios {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* CADA COMENTÁRIO */
+.comentario {
+    background-color: #111;
+    padding: 10px;
+    border-radius: 8px;
+    border-left: 3px solid #8a2be2;
+}
+
+
+
+/* TRAILER */
+
+#trailerBox {
+    width: 100%;
+    height: 80%;
+    justify-content: center; /* centraliza horizontal */
+    align-items: center;     /* centraliza vertical */
+}
+
+/* CONTAINER */
+.imagem-principal {
+    position: relative;
+    width: 50%;
+    height: 70%;
+    cursor: pointer;
+}
+
+/* IMAGEM */
+.imagem-principal img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* ESCURECER IMAGEM */
+.imagem-principal::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.5); /* controla o quão escuro */
+    border-radius: 10px;
+}
+
+/* BOTÃO PLAY (SEM CÍRCULO) */
+.botao-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    font-size: 70px;
+    color: white;
+
+    background: none;      /* remove fundo */
+    border-radius: 0;      /* remove círculo */
+    padding: 0;            /* remove espaço */
+
+    z-index: 2; /* fica acima do escurecimento */
+    transition: 0.3s;
+}
+
+/* HOVER */
+.imagem-principal:hover .botao-play {
+    transform: translate(-50%, -50%) scale(1.2);
+}

@@ -1,0 +1,358 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fundo roxo escuro */
+body {
+    background: #0a050f;
+    font-family: Arial, sans-serif;
+    padding-top: 70px;
+    color: white;
+}
+
+.pesquisa-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+#titulo {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 30px;
+    border-left: 4px solid #9b4dff;
+    padding-left: 15px;
+}
+
+.resultados-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 25px;
+    align-items: start;
+}
+
+.card-filme {
+    position: relative;
+    background: linear-gradient(145deg, #120c1c, #0a0612);
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: pointer;
+    border: 1px solid #9b4dff;
+}
+
+.card-imagem {
+    position: relative;
+    width: 100%;
+}
+
+.card-imagem img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+}
+
+.btn-configuracao {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: transparent;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 100;
+    border-radius: 8px;
+    font-size: 22px;
+    color: #ffffff;
+}
+
+.btn-configuracao:hover {
+    font-size: 25px;
+}
+
+.config-option {
+    flex: 1;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.config-option.edit {
+    background: #3a2a55;
+    color: #ffffff;
+}
+
+.config-option.delete {
+    background: #3a2a55;
+    color: #ffffff;
+}
+
+.config-option.edit:hover {
+    background: #ffbb00;
+    color: #ffffff;
+}
+
+.config-option.delete:hover {
+    background: #861010;
+    color: #ffffff;
+}
+
+.botoes-acao {
+    display: none;
+    gap: 10px;
+    margin-top: 10px;
+    margin-bottom: 8px;
+}
+
+.card-info {
+    padding: 12px;
+}
+
+.card-titulo {
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.card-linha {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+}
+
+.data-direita {
+    color: #c0c0c0;
+}
+
+.status-esquerda {
+    display: flex;
+    align-items: center;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+.status-agendado {
+    background: #ffd000;
+    color: #000;
+}
+
+.status-publicado {
+    background: #4caf50;
+    color: #fff;
+}
+
+.filtros {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.filtro-btn {
+    background: #2a1a45;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    color: #dbbaff;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-size: 14px;
+}
+
+.filtro-btn:hover {
+    background: #3a2a55;
+}
+
+.filtro-btn.ativo {
+    background: #9b4dff;
+    color: white;
+}
+
+.header-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.btn-adicionar {
+    background: #9b4dff;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: all 0.3s;
+    font-size: 14px;
+}
+
+.btn-adicionar:hover {
+    background: #7a3ac9;
+    transform: translateY(-2px);
+}
+
+.nao-encontrado {
+    text-align: center;
+    padding: 50px;
+    font-size: 16px;
+}
+
+/* TOAST NOTIFICAÇÃO */
+.toast {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #1e1a2f;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 40px;
+    font-size: 14px;
+    z-index: 2100;
+    display: none;
+    animation: fadeInUp 0.3s ease;
+    max-width: 90%;
+    text-align: center;
+}
+
+.toast.sucesso {
+    border: 1px solid #4caf50;
+    background: #1e2a1a;
+    box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+}
+
+.toast.erro {
+    border: 1px solid #f44336;
+    background: #2a1a1a;
+    box-shadow: 0 4px 15px rgba(244, 67, 54, 0.3);
+}
+
+/* MODAL DE EXCLUSÃO */
+.modal-confirmacao {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(1px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.modal-conteudo.modal-video {
+    background: linear-gradient(145deg, #120c1c, #0a0612);
+    border-radius: 20px;
+    width: 360px;
+    max-width: 90%;
+    border: 1px solid #9b4dff;
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.6);
+    overflow: hidden;
+    animation: fadeInUp 0.25s ease;
+}
+
+.modal-video-info {
+    padding: 20px 24px 18px 24px;
+}
+
+.modal-video-info h4 {
+    color: white;
+    font-size: 18px;
+    margin: 8px  0 14px 0;
+    border-left: 4px solid #9b4dff;
+    padding-left: 15px;
+}
+
+.modal-video-info p {
+    color: #f0f0f0;
+    font-size: 16px;
+    margin: 0 0 16px 0;
+    line-height: 1.4;
+}
+
+.modal-botoes {
+    display: flex;
+    gap: 12px;
+    padding: 8px 24px 24px 24px;
+    justify-content: space-between; 
+}
+
+.modal-btn {
+    border: none;
+    padding: 8px 24px;
+    border-radius: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+.modal-btn.cancelar {
+    background: #b3a1d3;
+    color: #070607;
+    
+}
+
+.modal-btn.cancelar:hover {
+    background: #3a2a55;
+    transform: translateY(-2px);
+    color: #ffffff;
+}
+
+.modal-btn.excluir {
+    background: #b00020;
+    color: white;
+}
+
+.modal-btn.excluir:hover {
+    background: #e00030;
+    transform: translateY(-2px);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsivo */
+@media (max-width: 500px) {
+    .card-linha {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+    
+    .filtros {
+        justify-content: center;
+    }
+    
+    .header-actions {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+}

@@ -1,0 +1,46 @@
+{
+    "principais": [
+        {
+            "titulo": "Crepúsculo",
+            "ano": 2008,
+            "nota": 5.2,
+            "imagem": "../imagens/FundoCrepusculo.png",
+            "link": "../abrirFilme/paginas/detalhe-filme.php?id=crepusculo"
+        },
+        {
+            "titulo": "Halloween",
+            "ano": 1978,
+            "nota": 7.7,
+            "imagem": "../imagens/halloween.png",
+            "link": "../abrirFilme/paginas/detalhe-filme.php?id=halloween"
+        },
+        {
+            "titulo": "Pânico",
+            "ano": 1996,
+            "nota": 7.2,
+            "imagem": "../imagens/panico.jpg",
+            "link": "../abrirFilme/paginas/detalhe-filme.php?id=panico"
+        },
+        {
+            "titulo": "Sexta-Feira 13",
+            "ano": 1980,
+            "nota": 6.5,
+            "imagem": "../imagens/sextaFeira.jpg",
+            "link": "../abrirFilme/paginas/detalhe-filme.php?id=sextaFeira"
+        },
+        {
+            "titulo": "A Casa de Cera",
+            "ano": 2005,
+            "nota": 5.5,
+            "imagem": "../imagens/casaCera.png",
+            "link": "../abrirFilme/paginas/detalhe-filme.php?id=casaCera"
+        },
+        {
+            "titulo": "Pearl",
+            "ano": 2022,
+            "nota": 7.0,
+            "imagem": "../imagens/pearl.jpg",
+            "link": "../abrirFilme/paginas/detalhe-filme.php?id=pearl"
+        }
+    ]
+}

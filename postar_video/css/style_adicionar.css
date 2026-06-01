@@ -1,0 +1,367 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fundo roxo escuro */
+body {
+    background: #0a050f;
+    font-family: Arial, sans-serif;
+    padding-top: 70px;
+    color: white;
+}
+
+.form-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.header-top {
+    display: flex;
+    justify-content: flex-start;  /* Alinha à esquerda */
+    align-items: center;
+    gap: 15px;  /* Espaço entre o título e o botão (ajuste esse valor) */
+    margin-bottom: 30px;
+}
+
+#titulo {
+    color: white;
+    font-size: 24px;
+    margin: 0px;
+    border-left: 4px solid #9b4dff;
+    padding-left: 15px;
+}
+
+/* Abas */
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #2a1a4a;
+}
+
+.tab-btn {
+    background: none;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #aaa;
+    transition: all 0.3s;
+    border-radius: 8px 8px 0 0;
+}
+
+.tab-btn:hover {
+    color: #9b4dff;
+}
+
+.tab-btn.ativo {
+    color: #9b4dff;
+    border-bottom: 3px solid #9b4dff;
+}
+
+/* Conteúdo das abas */
+.tab-content {
+    display: none;
+}
+
+.tab-content.ativo {
+    display: block;
+}
+
+/* Card do formulário */
+.card-form {
+    background: linear-gradient(145deg, #120c1c, #0a0612);
+    border-radius: 16px;
+    border: 1px solid #2a1a4a;
+    padding: 30px;
+    transition: all 0.3s;
+    box-shadow: 0 5px 15px rgba(155, 77, 255, 0.3);
+    border-color: #9b4dff;
+}
+
+
+/* Grupos de formulário */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: #b9a9ff;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    background: #1a1228;
+    border: 1px solid #2a1a4a;
+    border-radius: 8px;
+    color: white;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #9b4dff;
+    box-shadow: 0 0 5px rgba(155, 77, 255, 0.3);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #5a4a7a;
+}
+
+/* Linha dupla */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Botão de envio */
+.btn-submit {
+    background: #9b4dff;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: all 0.3s;
+    margin-top: 20px;
+}
+
+.btn-submit:hover {
+    background: #7a3ac9;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(155, 77, 255, 0.4);
+}
+
+/* Botão voltar */
+.btn-voltar {
+    display: inline-block;
+    background: #9b4dff;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 7px 13px;
+    border-radius: 8px;
+    margin-bottom: 0px;
+    transition: all 0.3s;
+    font-size: 18px;
+}
+
+.btn-voltar:hover {
+    background: #7a3ac9;
+    color: #ffffff;
+}
+
+/* Preview */
+.preview-video, .preview-trailer, .preview-thumbnail {
+    margin-top: 10px;
+    display: none;
+    text-align: center;
+}
+
+.preview-video video, .preview-trailer video {
+    max-width: 100%;
+    max-height: 200px;
+    border-radius: 8px;
+    border: 1px solid #2a1a4a;
+    margin: 0 auto;
+    display: block;
+}
+
+.preview-thumbnail img {
+    max-width: 100%;
+    max-height: 200px;
+    border-radius: 8px;
+    border: 1px solid #2a1a4a;
+    object-fit: cover;
+    margin: 0 auto;
+    display: block;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .card-form {
+        padding: 20px;
+    }
+    
+    .form-container {
+        padding: 15px;
+    }
+    
+    .tab-btn {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+}
+
+/* Input file customizado */
+input[type="file"] {
+    padding: 10px;
+    background: #1a1228;
+    border: 1px solid #2a1a4a;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    width: 100%;
+}
+
+input[type="file"]::-webkit-file-upload-button {
+    background: #9b4dff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+input[type="file"]::-webkit-file-upload-button:hover {
+    background: #7a3ac9;
+}
+
+/* Radio buttons */
+.radio-group {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+.radio-group input[type="radio"] {
+    width: auto;
+    margin: 0;
+    cursor: pointer;
+}
+
+/* Campo de agendamento */
+.campo-agendamento {
+    display: none;
+    margin-top: 15px;
+    padding: 15px;
+    background: #1a1228;
+    border-radius: 8px;
+    border: 1px solid #2a1a4a;
+}
+
+.campo-agendamento label {
+    margin-bottom: 8px;
+}
+
+.campo-agendamento input {
+    background: #120c1c;
+}
+
+/* Mensagens */
+.mensagem {
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    display: none;
+}
+
+.mensagem.sucesso {
+    background: rgba(76, 175, 80, 0.2);
+    border: 1px solid #4caf50;
+    color: #4caf50;
+    display: block;
+}
+
+.mensagem.erro {
+    background: rgba(244, 67, 54, 0.2);
+    border: 1px solid #f44336;
+    color: #f44336;
+    display: block;
+}
+
+
+/* Botões de adicionar/remover */
+.btn-adicionar {
+    background: #2a1a4a;
+    color: #9b4dff;
+    border: 1px solid #9b4dff;
+    padding: 6px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    width: 100%;
+    transition: all 0.3s;
+}
+
+.btn-adicionar:hover {
+box-shadow: 0 5px 15px rgba(155, 77, 255, 0.4);
+    color: white;
+}
+
+.btn-remover {
+    background: #2a1a4a;
+    color: #f44336;
+    border: 1px solid #f44336;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.btn-remover:hover {
+    background: #f44336;
+    color: white;
+}
+
+.campo-item {
+    margin-bottom: 10px;
+}
+
+.btn-voltar-form {
+    background: #2a1a4a;
+    color: white;
+    border: 1px solid #9b4dff;
+    padding: 14px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    flex: 1;
+    transition: all 0.3s;
+}
+
+.btn-voltar-form:hover {
+    background: #1a1228;
+    transform: translateY(-2px);
+}
