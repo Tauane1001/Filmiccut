@@ -1,0 +1,6 @@
+.form-container{
+    display: none;
+}
+.form-container.ativo {
+    display: block;
+}

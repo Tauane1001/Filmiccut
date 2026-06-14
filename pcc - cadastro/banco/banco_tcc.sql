@@ -1,0 +1,24 @@
+-- CRIAR BANCO DE DADOS
+CREATE DATABASE IF NOT EXISTS banco_tcc;
+USE banco_tcc;
+
+-- CRIAR TABELA USUARIOS (já com todas as colunas)
+CREATE TABLE IF NOT EXISTS usuarios (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    usuario VARCHAR(50) NOT NULL UNIQUE,
+    email VARCHAR(100) NOT NULL UNIQUE,
+    senha VARCHAR(255) NOT NULL,
+    data_cadastro TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    foto_perfil VARCHAR(255) DEFAULT NULL,
+    ultimo_login TIMESTAMP NULL,
+    ultima_alteracao_nome DATETIME NULL,
+    confirmacao_idade BOOLEAN DEFAULT FALSE,
+    aceite_termos BOOLEAN DEFAULT FALSE,
+    data_aceite_termos TIMESTAMP NULL
+);
+
+-- VER SE TABELA FOI CRIADA CORRETAMENTE
+SHOW TABLES;
+DESCRIBE usuarios;
+
+SELECT * FROM usuarios;
